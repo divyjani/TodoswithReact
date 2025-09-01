@@ -1,0 +1,20 @@
+
+.todos-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.todos{
+    display:flex;
+    align-items: center;
+    gap:5px;
+    padding:0 10px;
+}
+
+.btns{ 
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
